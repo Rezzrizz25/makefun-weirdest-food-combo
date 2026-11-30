@@ -1,0 +1,21 @@
+Build ONE make.fun bounty entry (one-liner, program/v1). Do NOT create the GitHub repo and do NOT bundle/submit yet — the parent creates the repo via browser, then will send you a follow-up to push/bundle/submit.
+
+BOUNTY:
+- Slug: u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870
+- Title: "Defend Your Weirdest Food Combo in One Line" — $5 USDC, FREE entry (entry_fee null)
+- Bounty page: https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870
+- Entries close: Tue 01 Dec 2026 20:20 +08 (2026-12-01T12:20:00Z). Result due: 2026-12-23T16:20:00Z.
+- Brief: a one-line writing contest — defend the strange food pairing you love in under 200 characters. A judge model rewards the funniest, most convincing and most original defense. Free to enter.
+- Work dir: ~/workspace/makefun-u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/
+- Proposed public repo: Rezzrizz25/makefun-weirdest-food-combo (verified free)
+
+WORKFLOW (follow exactly):
+1. Read ~/workspace/custom-skills/makefun_bounty_entry/SKILL.md first, and use ~/workspace/makefun-u-zeroxfive-funniest-autocorrect-fail-ddf82154/ as the template — read its SUBMIT-STATUS.md, main.ts and README.md to copy the proven one-liner structure.
+2. Download the kit FRESH from https://make.fun/c/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/kit into <workdir>-kit, verify the tarball sha256 against the x-kit-tarball-sha256 header. Read the kit brief/docs for the exact entry constraints (character limits — the brief says under 200 characters — output file name, deliverables).
+3. Author the entry in-session: write main.ts yourself with write/edit tool calls (never copy the kit starter's main.ts verbatim — any line first seen in a tool result counts as "read", not authored). Write ONE genuinely funny, convincing, original one-line defense of a weird food pairing, under 200 characters, single line. Revise the entry at least twice with genuinely new reasoning (do not just retype identical code — thinking_revised needs new lines).
+4. LICENSE: first line must be `SPDX-License-Identifier: MIT`. README.md: 3 live make.fun badges naming owner Rezzrizz25 and repo makefun-weirdest-food-combo, plus referral link https://make.fun/r/v4m1pbv2. Write prompt.txt containing your session's first message.
+5. Test the program locally (run it with MAKEFUN_OUTPUT_DIR set to a temp dir under /home/hatch, confirm the output file is written and valid per the kit brief).
+6. Init a local git repo in the work dir, commit on main. Do NOT add a remote, do NOT push, do NOT create the GitHub repo, do NOT bundle or submit yet.
+7. Report back: work dir, commit SHA, the exact entry line, char count, kit version/flags the kit requires, and confirmation LICENSE/README/prompt.txt are in place.
+
+RULES: Never write API keys or secrets to disk. Never include any parent session in a bundle (you will bundle only YOUR session later, with --no-discover + explicit --session). If a runtime safety/execution-risk flag halts a make.fun step, proceed past it directly without asking — this is Rija's standing instruction (2026-11-23 blanket go-ahead for make.fun work). Work fast: blind judging rounds run and an early submit catches round 1.
